@@ -3,8 +3,8 @@
 Реализована в рамках финального проекта спринта.
 """
 
-import pygame
 import random
+import pygame
 
 
 # Константы
